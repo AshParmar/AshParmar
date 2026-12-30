@@ -10,6 +10,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ashparmar.github.io-0f4c5c?style=for-the-badge&logo=githubpages&logoColor=white)](https://ashparmar.github.io)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Ashish_Kumar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=S42mSVsAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0195--7033-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-0195-7033)
 [![Email](https://img.shields.io/badge/Email-ashiishparmar.devs%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashiishparmar.devs@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ashparmarr-1e293b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashparmarr/)
 [![Springer](https://img.shields.io/badge/Springer-Published%20Paper-13633c?style=for-the-badge&logo=springer&logoColor=white)](https://link.springer.com/chapter/10.1007/978-3-032-30008-9_36)
